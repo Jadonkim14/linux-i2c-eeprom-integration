@@ -1,0 +1,9 @@
+# Local board images and extracted image directories
+/Armbian_*.img
+/Armbian_*.img.xz
+/radxa-zero3_*.img
+/radxa-zero3_*.img.xz
+
+# Local flashing tool and DTB copy
+/usbimager_*/
+/rk3566-radxa-zero-3e.dtb
